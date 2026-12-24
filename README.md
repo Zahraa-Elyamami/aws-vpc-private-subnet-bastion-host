@@ -1,7 +1,7 @@
 # AWS VPC Architecture: Secure SSH Access to a Private Subnet via Bastion Host
 
 ## Overview
-In a production AWS environment, backend servers and databases should never be exposed directly to the public internet. This project demonstrates how to isolate an Amazon EC2 instance inside a private subnet while maintaining secure administrative access using a public-facing bastion host (`ps_webserver`) in `us-east-1`.
+In a production AWS environment, backend servers and databases should never be exposed directly to the public internet. This project demonstrates how to isolate an Amazon EC2 instance inside a private subnet while maintaining secure administrative access using a public-facing bastion host (`ps_webserver`) in `us-east-2`.
 
 ## Architecture & Traffic Flow
 1. **Local Machine → Bastion Host (`ps_webserver`):** Administrator initiates an SSH connection over Port 22 to the public subnet instance using a private `.pem` key pair.
