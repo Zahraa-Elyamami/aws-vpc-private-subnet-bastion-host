@@ -2,6 +2,8 @@
 
 ## Overview
 In a production AWS environment, backend servers and databases should never be exposed directly to the public internet. This project demonstrates how to isolate an Amazon EC2 instance inside a private subnet while maintaining secure administrative access using a public-facing bastion host (`ps_webserver`) in `us-west-2` (Oregon) from a Linux (WSL) environment.
+## Architecture Diagram
+![Bastion Host Architecture Diagram](0-bastion-architecture-diagram.jpg)
 
 ## VPC Architecture & Resource Map
 ![VPC Resource Map](1-vpc-resource-map.png)
